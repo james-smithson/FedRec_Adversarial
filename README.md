@@ -2,7 +2,11 @@
 
 This repository contains a Jupyter notebook that simulates adversarial model update poisoning attacks against a federated learning system called FedRec.
 
-This work formed part of an MEng Dissertation Research Project
+The FedRec system was proposed by Mashhadi et al. in: https://arxiv.org/abs/2011.07271. The authors' code is available at: https://github.com/MahdiBoloursazMashhadi/FedRec.
+
+The model replacement attack was proposed by Bagdasaryan et al. in: https://arxiv.org/abs/1807.00459.
+
+This work formed part of an MEng Dissertation Research Project which was awarded the Rohde and Schwarz Prize for the best project in Communications and Signal Processing with a grade of 78%.
 
 ## Overview
 
